@@ -1,0 +1,12 @@
+name = "CliqueCounterexample"
+version = "0.1.0"
+defaultTargets = ["CliqueCounterexample"]
+leanOptions = { autoImplicit = false, warningAsError = true }
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "1bbe1d46266bdb340f31dad798f2c8b0dcefcaae"
+
+[[lean_lib]]
+name = "CliqueCounterexample"

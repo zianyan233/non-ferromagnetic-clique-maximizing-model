@@ -1,0 +1,13 @@
+Matrix: symmetric, entrywise nonnegative; quadratic form = -1/16777216
+n=0: all 1 labeled graphs passed; equality exactly for unions of cliques
+n=1: all 1 labeled graphs passed; equality exactly for unions of cliques
+n=2: all 2 labeled graphs passed; equality exactly for unions of cliques
+n=3: all 8 labeled graphs passed; equality exactly for unions of cliques
+n=4: all 64 labeled graphs passed; equality exactly for unions of cliques
+n=5: all 1024 labeled graphs passed; equality exactly for unions of cliques
+star K1,7: exact comparison passed
+biclique K4,4: exact comparison passed
+K8 minus one edge: exact comparison passed
+C8: exact comparison passed
+K4 disjoint union P4: exact comparison passed
+Finite replay complete; the unbounded assertion is proved separately.

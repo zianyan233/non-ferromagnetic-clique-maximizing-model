@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this research note and its source conjecture."
+title: "A clique-maximizing model with a negative eigenvalue"
+type: software
+authors:
+  - name: "Lane 51 research note"
+version: "0.1.0"
+date-released: "2026-12-15"
+license: MIT
+references:
+  - type: article
+    title: "A reverse Sidorenko inequality"
+    authors:
+      - family-names: Sah
+        given-names: Ashwin
+      - family-names: Sawhney
+        given-names: Mehtaab
+      - family-names: Stoner
+        given-names: David
+      - family-names: Zhao
+        given-names: Yufei
+    journal: "Inventiones mathematicae"
+    year: 2020
+    volume: 221
+    issue: 2
+    start: 665
+    end: 711
+    doi: "10.1007/s00222-020-00956-9"

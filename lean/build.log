@@ -1,0 +1,26 @@
+$ bash -c lean --version && lake env lean -DautoImplicit=false -DwarningAsError=true CliqueCounterexample.lean && lake build
+Lean (version 4.37.0-rc2, arm64-apple-darwin24.6.0, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)
+'CliqueCounterexample.counterexample' depends on axioms: [propext, choice, Quot.sound]
+⚠ [4285/4287] Built CliqueCounterexample (1.0s)
+warning: CliqueCounterexample.lean: imports `Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Combinatorics.SimpleGraph.DegreeSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: CliqueCounterexample.lean:389:0: 'CliqueCounterexample.counterexample' depends on axioms: [propext, choice, Quot.sound]
+⚠ [4286/4287] Ran CliqueCounterexample:irArts
+warning: CliqueCounterexample.lean: imports `Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Combinatorics.SimpleGraph.DegreeSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CliqueCounterexample.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (4287 jobs).
+exit=0

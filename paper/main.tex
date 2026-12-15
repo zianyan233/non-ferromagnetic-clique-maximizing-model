@@ -1,0 +1,116 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{A clique-maximizing model with a negative eigenvalue}
+\author{Lane 51 research note}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a three-spin counterexample to the conjectured converse of
+Sah--Sawhney--Stoner--Zhao's ferromagnetic clique-maximization theorem.
+A dominant loop and a weak non-positive-semidefinite two-spin block
+satisfy the clique upper bound for every finite simple source graph,
+including irregular graphs.
+\end{abstract}
+
+For a symmetric nonnegative matrix $H$ with all spin weights one, write
+\[
+ Z_H(G)=\sum_{f:V(G)\to [3]}\prod_{uv\in E(G)} H_{f(u),f(v)}.
+\]
+In \cite[\S1.4, Theorem 1.14]{SSSZ}, every positive semidefinite model is
+shown to satisfy the clique inequality
+\begin{equation}
+ Z_H(G)\le\prod_{v\in V(G)} Z_H(K_{d_v+1})^{1/(d_v+1)}
+ \qquad\text{for every finite simple graph }G .
+ \tag{1.2}
+\end{equation}
+The authors conjecture the converse immediately after the theorem.
+
+\begin{theorem}
+Let $\epsilon=2^{-24}$ and let
+\[
+ H=\begin{pmatrix}1&0&0\\0&\epsilon&\epsilon\\0&\epsilon&0\end{pmatrix}.
+\]
+Then $H$ satisfies (1.2) but is not positive semidefinite. Equality in
+(1.2) holds precisely for disjoint unions of complete graphs.
+\end{theorem}
+
+\begin{proof}
+The vector $(0,1,-1)$ has quadratic form $-\epsilon$, so $H$ is not
+positive semidefinite. Equal spin weights $1/3$ instead of $1$ would
+multiply each side of (1.2) by $3^{-|V(G)|}$, leaving the claim unchanged.
+
+Both sides factor over the connected components; each vertex's degree
+is unchanged on passing to its component. The empty graph gives
+equality. For a complete component of order $k\ge1$, there are $k$
+identical factors of $Z_H(K_k)^{1/k}$, so this component gives equality.
+It remains to consider a connected, noncomplete component $G$.
+
+Write $n=|V(G)|$, $m=|E(G)|$, let $d$ be the minimum degree, and put
+$k=d+1$, $e=\binom{k}{2}$. Here $1\le d\le n-2$ and $n\ge3$. In a
+nonzero-weight assignment, either all vertices are assigned spin $1$,
+or every vertex is assigned spin $2$ or $3$: any assignment mixing the
+two blocks has a crossing edge by connectedness. The first assignment
+has weight $1$; the second block contributes at most $2^n\epsilon^m$.
+In fact it contributes exactly $i(G)\epsilon^m$, where $i(G)$ counts
+independent sets, since spin $3$ may occupy only an independent set.
+
+The degree sum gives $2m\ge nd$. Consequently
+\[
+ 2(m-e) \ge d(n-d-1)
+ =n-2+(d-1)(n-d-2)\ge n-2.
+\]
+In particular $24(m-e)\ge 12(n-2)>3n+1$ for $n\ge3$. Since $k\le n\le
+2^n$, it follows that
+\[
+ 2k\, 4^n\epsilon^m\le 2^{3n+1}\epsilon^m<\epsilon^e.
+\]
+We used $4^n$ as an upper bound rather than the sharper $2^n$.
+
+For $0\le x\le1$ and integer $k\ge1$, integrating $(1+t)^{-1}\ge1/2$
+on $[0,x]$ gives $\log(1+x)\ge x/2$. Hence
+$(1+x)^{1/k}\ge 1+x/(2k)$ by the tangent line to the exponential.
+The all-$1$ and all-$2$ assignments in $K_k$ give
+$Z_H(K_k)\ge1+\epsilon^e$; all clique partition functions are at least
+$1$. Thus the single factor at a minimum-degree vertex suffices:
+\[
+ Z_H(G)\le 1+4^n\epsilon^m
+ < 1+\frac{\epsilon^e}{2k}
+ \le Z_H(K_k)^{1/k}
+ \le \prod_{v\in V(G)}Z_H(K_{d_v+1})^{1/(d_v+1)} .
+\]
+This proves the inequality, with strictness on every connected
+noncomplete component. Since all factors are positive, it also proves
+the equality criterion.
+\end{proof}
+
+The construction uses the fixed-weight, scalar definition in (1.2).
+It does not assert the vertex-inhomogeneous strengthening with arbitrary
+fugacity vectors. The mechanism is the edge-count gap: the weak block
+loses at least $(n-2)/2$ further powers of $\epsilon$ compared with the
+smallest reference clique. Neither the sign obstruction nor the
+irregular-graph estimate depends on a numerical search.
+
+\paragraph{Why three spins are needed.}
+For a symmetric nonnegative $2\times2$ matrix $W$ with unit spin weights
+that is not positive semidefinite, its eigenvalues satisfy $\lambda>0$
+and $\mu<0$: nonnegative trace rules out both eigenvalues being
+nonpositive with one negative. On cycles, $Z_W(C_j)=\mathrm{tr}(W^j)$
+by the closed-walk expansion. In particular,
+$Z_W(K_3)=\lambda^3+\mu^3<\lambda^3$, whereas
+$Z_W(C_4)=\lambda^4+\mu^4>\lambda^4$. The required inequality for
+$G=C_4$ would be $Z_W(C_4)\le Z_W(K_3)^{4/3}$, contradicting these
+two strict inequalities. A one-spin nonnegative matrix is automatically
+positive semidefinite. Thus the witness has the smallest possible spin
+count among unit-spin-weight models.
+
+\begin{thebibliography}{9}
+\bibitem{SSSZ} A.~Sah, M.~Sawhney, D.~Stoner, and Y.~Zhao,
+\emph{A reverse Sidorenko inequality},
+Inventiones Mathematicae \textbf{221} (2020), 665--711.
+\href{https://doi.org/10.1007/s00222-020-00956-9}{doi:10.1007/s00222-020-00956-9}.
+\end{thebibliography}
+\end{document}

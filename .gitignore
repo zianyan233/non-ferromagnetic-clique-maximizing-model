@@ -1,0 +1,13 @@
+.DS_Store
+lean/.lake/
+*.olean
+*.ilean
+*.ir
+*.pyc
+__pycache__/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+.codex-tasks/
