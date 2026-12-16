@@ -21,5 +21,6 @@
   "abstract": "A nonnegative three-spin matrix with a negative eigenvalue satisfies the degree-dependent clique bound for every finite simple graph, including irregular graphs. Equality holds exactly for disjoint unions of cliques. This disproves the conjectured converse for a fixed weighted model, not the stronger version with arbitrary vertex fugacities.",
   "aiDisclosure": "AI-assisted research preprint; the independent AI audit is not human peer review.",
   "verification": "Lean 4.33.1 checks the negative quadratic form and the clique inequality with roots defined by their unique nonnegative values. Equality and spin minimality are proved on paper. Exact Python checks cover 1,100 small graphs and five larger examples. All 3 axiom queries report only standard axioms.",
-  "github": "https://github.com/zianyan233/non-ferromagnetic-clique-maximizing-model"
+  "github": "https://github.com/zianyan233/non-ferromagnetic-clique-maximizing-model",
+  "zenodoDoi": "10.5281/zenodo.25265344"
 }
