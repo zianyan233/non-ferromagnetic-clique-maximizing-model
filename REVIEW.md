@@ -32,8 +32,9 @@ This is an internal proof audit, not external peer review.
    suppresses the correction, rather than amplifying it.
 6. **Radical and strictness.** The proof uses a lower bound on the root
    of the reference clique partition function; Jensen's usual upper
-   bound would not suffice. The logarithm estimate integrates over
-   `[0,x]` with `x <= 1`. The positive correction from the all-second-spin
+   bound would not suffice. The finite estimate uses `2jy <= x <= 1` to absorb the cross term
+   in the induction step. The root is uniquely specified by nonnegativity
+   and its ordinary integer power. The positive correction from the all-second-spin
    assignment is real even for large cliques; there is no approximation
    that rounds it to zero. Strictness propagates through products because
    each partition function is positive.

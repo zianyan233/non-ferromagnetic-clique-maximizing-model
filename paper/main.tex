@@ -1,10 +1,11 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage[margin=27mm]{geometry}
-\usepackage[hidelinks]{hyperref}
+\usepackage[hidelinks,pdfauthor={Yuanhongde Wang},
+  pdftitle={A clique-maximizing model with a negative eigenvalue}]{hyperref}
 \newtheorem{theorem}{Theorem}
 \title{A clique-maximizing model with a negative eigenvalue}
-\author{Lane 51 research note}
+\author{Yuanhongde Wang}
 \date{15 December 2026}
 \begin{document}
 \maketitle
@@ -20,7 +21,7 @@ For a symmetric nonnegative matrix $H$ with all spin weights one, write
 \[
  Z_H(G)=\sum_{f:V(G)\to [3]}\prod_{uv\in E(G)} H_{f(u),f(v)}.
 \]
-In \cite[\S1.4, Theorem 1.14]{SSSZ}, every positive semidefinite model is
+In \cite[Section~1.4, Theorem 1.14]{SSSZ}, every positive semidefinite model is
 shown to satisfy the clique inequality
 \begin{equation}
  Z_H(G)\le\prod_{v\in V(G)} Z_H(K_{d_v+1})^{1/(d_v+1)}
@@ -28,6 +29,10 @@ shown to satisfy the clique inequality
  \tag{1.2}
 \end{equation}
 The authors conjecture the converse immediately after the theorem.
+The qualification about irregular graphs is essential. As noted in
+\cite[Section~1.4]{SSSZ}, the Widom--Rowlinson example works on regular
+graphs but fails on the star $K_{1,4}$. Our model retains the full
+degree-dependent inequality.
 
 \begin{theorem}
 Let $\epsilon=2^{-24}$ and let
@@ -70,9 +75,10 @@ In particular $24(m-e)\ge 12(n-2)>3n+1$ for $n\ge3$. Since $k\le n\le
 \]
 We used $4^n$ as an upper bound rather than the sharper $2^n$.
 
-For $0\le x\le1$ and integer $k\ge1$, integrating $(1+t)^{-1}\ge1/2$
-on $[0,x]$ gives $\log(1+x)\ge x/2$. Hence
-$(1+x)^{1/k}\ge 1+x/(2k)$ by the tangent line to the exponential.
+For $0\le x\le1$ and integer $k\ge1$, set $y=x/(2k)$. We have
+$(1+y)^j\le1+2jy$ for $0\le j\le k$. Indeed, this is equality at
+$j=0$, and the induction step follows by multiplying by $1+y$ and
+using $2jy\le1$. Thus $(1+x)^{1/k}\ge1+x/(2k)$.
 The all-$1$ and all-$2$ assignments in $K_k$ give
 $Z_H(K_k)\ge1+\epsilon^e$; all clique partition functions are at least
 $1$. Thus the single factor at a minimum-degree vertex suffices:
@@ -106,6 +112,12 @@ $G=C_4$ would be $Z_W(C_4)\le Z_W(K_3)^{4/3}$, contradicting these
 two strict inequalities. A one-spin nonnegative matrix is automatically
 positive semidefinite. Thus the witness has the smallest possible spin
 count among unit-spin-weight models.
+
+\paragraph{Verification.}
+The Lean source treats the clique bound and a negative
+quadratic form. The equality criterion and the two-spin obstruction
+are paper arguments. Separate integer checks cover small examples.
+This is an AI-assisted preprint.
 
 \begin{thebibliography}{9}
 \bibitem{SSSZ} A.~Sah, M.~Sawhney, D.~Stoner, and Y.~Zhao,

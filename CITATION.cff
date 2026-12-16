@@ -3,7 +3,9 @@ message: "Please cite this research note and its source conjecture."
 title: "A clique-maximizing model with a negative eigenvalue"
 type: software
 authors:
-  - name: "Lane 51 research note"
+  - family-names: "Wang"
+    given-names: "Yuanhongde"
+    orcid: "https://orcid.org/0009-0002-0915-1481"
 version: "0.1.0"
 date-released: "2026-12-15"
 license: MIT
@@ -26,3 +28,12 @@ references:
     start: 665
     end: 711
     doi: "10.1007/s00222-020-00956-9"
+
+preferred-citation:
+  type: unpublished
+  title: "A clique-maximizing model with a negative eigenvalue"
+  authors:
+    - family-names: "Wang"
+      given-names: "Yuanhongde"
+      orcid: "https://orcid.org/0009-0002-0915-1481"
+  year: 2026

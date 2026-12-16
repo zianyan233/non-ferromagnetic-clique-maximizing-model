@@ -10,4 +10,4 @@ paper/*.log
 paper/*.out
 paper/*.fls
 paper/*.fdb_latexmk
-.codex-tasks/
+.*-tasks/
